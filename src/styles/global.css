@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+@import '@fontsource/press-start-2p';
+
+/* Cafofo palette: the same 4 colors as the logo (docs/brand/cafofo.gpl). */
+@theme {
+  --color-outline: #262b44;
+  --color-roof: #9e2835;
+  --color-body: #feae34;
+  --color-highlight: #fafdff;
+
+  --font-pixel: 'Press Start 2P', monospace;
+}
+
+/* Keep pixel art crisp when scaled. */
+img {
+  image-rendering: pixelated;
+}
