@@ -1,48 +1,48 @@
 {
-    "name": "cafofo-web",
-    "version": "0.1.0",
-    "private": true,
-    "description": "Cafofo web client: open source, self-hosted pixel art virtual office",
-    "type": "module",
-    "license": "MIT",
-    "author": {
-        "name": "Pedro Henrique Martins Borges",
-        "email": "pedro.henrique.martins404@gmail.com",
-        "url": "https://github.com/piedro404"
-    },
-    "engines": {
-        "node": ">=22.9.0"
-    },
-    "scripts": {
-        "dev": "vite",
-        "build": "tsc --noEmit && vite build",
-        "preview": "vite preview",
-        "typecheck": "tsc --noEmit",
-        "format": "prettier --write .",
-        "format:check": "prettier --check ."
-    },
-    "repository": {
-        "type": "git",
-        "url": "git+https://github.com/piedro404/cafofo-web.git"
-    },
-    "bugs": {
-        "url": "https://github.com/piedro404/cafofo-web/issues"
-    },
-    "homepage": "https://github.com/piedro404/cafofo-web#readme",
-    "dependencies": {
-        "@fontsource/press-start-2p": "^5.3.1",
-        "react": "^19.3.1",
-        "react-dom": "^19.3.1"
-    },
-    "devDependencies": {
-        "@tailwindcss/vite": "^4.3.5",
-        "@types/react": "^19.3.4",
-        "@types/react-dom": "^19.3.0",
-        "@vitejs/plugin-react": "^6.3.1",
-        "prettier": "^3.10.3",
-        "prettier-plugin-tailwindcss": "^0.8.1",
-        "tailwindcss": "^4.3.5",
-        "typescript": "^7.0.2",
-        "vite": "^8.4.4"
-    }
+  "name": "cafofo-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cafofo web client: open source, self-hosted pixel art virtual office",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Pedro Henrique Martins Borges",
+    "email": "pedro.henrique.martins404@gmail.com",
+    "url": "https://github.com/piedro404"
+  },
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/piedro404/cafofo-web.git"
+  },
+  "bugs": {
+    "url": "https://github.com/piedro404/cafofo-web/issues"
+  },
+  "homepage": "https://github.com/piedro404/cafofo-web#readme",
+  "dependencies": {
+    "@fontsource/press-start-2p": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "prettier": "^3.10.3",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
 }
