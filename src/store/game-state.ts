@@ -66,18 +66,17 @@ export function applyServerMessage(state: GameState, message: ServerMessage): Ga
         },
       };
     }
-    case 'leave':
+    case 'leave': {
       const { [message.id]: _, ...remainingPlayers } = state.players;
       return {
         ...state,
         players: remainingPlayers,
       };
+    }
     case 'error':
       return {
         ...state,
         error: message.message,
       };
-    default:
-      return state;
   }
 }
