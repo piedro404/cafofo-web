@@ -4,8 +4,8 @@ import { PROTOCOL_VERSION } from '@/protocol';
 import { applyServerMessage, initialGameState, type GameState } from './game-state';
 
 type GameActions = {
-    join: (name: string) => void;
-}
+  join: (name: string) => void;
+};
 
 export const useGameStore = create<GameState & GameActions>()((set) => ({
   ...initialGameState,
