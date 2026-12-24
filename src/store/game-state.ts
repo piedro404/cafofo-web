@@ -1,4 +1,4 @@
-import type { PlayerState, ServerMessage } from '@/protocol';
+import type { PlayerState, ServerMessage, WorldInfo } from '@/protocol';
 
 export type ConnectionStatus = 'idle' | 'connecting' | 'connected' | 'disconnected';
 
@@ -7,6 +7,7 @@ export type GameState = {
   selfId: string | null;
   players: Record<string, PlayerState>;
   error: string | null;
+  world: WorldInfo | null;
 };
 
 export const initialGameState: GameState = {
@@ -14,6 +15,7 @@ export const initialGameState: GameState = {
   selfId: null,
   players: {},
   error: null,
+  world: null,  
 };
 
 export function applyServerMessage(state: GameState, message: ServerMessage): GameState {
@@ -25,6 +27,7 @@ export function applyServerMessage(state: GameState, message: ServerMessage): Ga
         players: Object.fromEntries(message.players.map((player) => [player.id, player])),
         status: 'connected',
         error: null,
+        world: message.world,
       };
     case 'join':
       return {
